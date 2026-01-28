@@ -1,0 +1,357 @@
+.kids-mode-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.kids-header {
+  text-align: center;
+}
+
+.kids-title {
+  font-size: 32px;
+  color: var(--gaia-primary);
+  margin-bottom: 8px;
+}
+
+.kids-subtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+.age-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.age-btn {
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.6);
+  border: 2px solid rgba(45, 95, 63, 0.2);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.age-btn:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateY(-2px);
+}
+
+.age-btn.active {
+  background: var(--gaia-primary);
+  border-color: var(--gaia-primary);
+  box-shadow: 0 4px 12px rgba(45, 95, 63, 0.3);
+}
+
+.age-btn.active .age-label {
+  color: white;
+}
+
+.age-icon {
+  font-size: 20px;
+}
+
+.age-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.story-card {
+  padding: 25px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.story-illustration {
+  font-size: 64px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.story-info {
+  flex: 1;
+}
+
+.story-card-title {
+  font-size: 20px;
+  color: var(--gaia-primary);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.story-subtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.story-meta {
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.story-age,
+.story-time {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.read-btn {
+  padding: 12px;
+  background: linear-gradient(135deg, var(--gaia-primary) 0%, var(--gaia-secondary) 100%);
+  color: white;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.read-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(45, 95, 63, 0.3);
+}
+
+.no-stories {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.no-stories-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.no-stories-text {
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+.kids-info {
+  padding: 25px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  box-shadow: var(--shadow-md);
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(139, 115, 85, 0.05) 100%);
+}
+
+.info-icon {
+  font-size: 48px;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.1));
+}
+
+.info-content {
+  flex: 1;
+}
+
+.info-title {
+  font-size: 18px;
+  color: var(--gaia-primary);
+  margin-bottom: 8px;
+}
+
+.info-text {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Story Modal */
+.story-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(26, 47, 35, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.story-modal {
+  max-width: 700px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl);
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  background: rgba(239, 68, 68, 0.9);
+  color: white;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.modal-close:hover {
+  background: rgba(220, 38, 38, 1);
+  transform: rotate(90deg);
+}
+
+.modal-header {
+  text-align: center;
+  padding: 40px 30px 30px;
+  border-bottom: 2px solid rgba(45, 95, 63, 0.1);
+}
+
+.modal-illustration {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.modal-title {
+  font-size: 28px;
+  color: var(--gaia-primary);
+  margin-bottom: 8px;
+}
+
+.modal-subtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin-bottom: 15px;
+}
+
+.modal-meta {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.modal-content {
+  padding: 30px;
+}
+
+.story-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.story-text p {
+  margin-bottom: 15px;
+}
+
+.story-text p:empty {
+  margin-bottom: 5px;
+}
+
+.story-moral {
+  padding: 25px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(139, 115, 85, 0.1) 100%);
+  border: 2px solid var(--gaia-gold);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: 20px;
+}
+
+.moral-icon {
+  font-size: 48px;
+  flex-shrink: 0;
+}
+
+.moral-title {
+  font-size: 18px;
+  color: var(--gaia-gold);
+  margin-bottom: 8px;
+}
+
+.moral-text {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .kids-title {
+    font-size: 24px;
+  }
+
+  .stories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .age-filter {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    justify-content: flex-start;
+    padding-bottom: 10px;
+  }
+
+  .age-btn {
+    flex-shrink: 0;
+  }
+
+  .kids-info {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .story-modal {
+    max-height: 85vh;
+  }
+
+  .modal-header {
+    padding: 30px 20px 20px;
+  }
+
+  .modal-illustration {
+    font-size: 60px;
+  }
+
+  .modal-title {
+    font-size: 22px;
+  }
+
+  .modal-content {
+    padding: 20px;
+  }
+
+  .story-moral {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
